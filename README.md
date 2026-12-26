@@ -61,3 +61,7 @@ cd paper && pdflatex main && bibtex main && pdflatex main && pdflatex main
 Three coders, the adjudicator and one monitor are Claude models, and the analysis was run by Claude agents under the
 author's direction; Claude Sonnet 5.5 is one of the four packages studied. The fourth coder and the second monitor are
 GPT-6.1 Sol, also one of the packages. Each coder's and each monitor's results are reported separately.
+
+## Licence
+
+The code (`.py` and `.sh` files) is under the MIT licence, see [LICENSE](LICENSE). The data, the paper and the other text are under [CC BY 4.0](LICENSE-CC-BY-4.0.txt), as on Zenodo.
